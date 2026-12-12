@@ -1,0 +1,156 @@
+import { StyleSheet, Platform} from 'react-native';
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#f8f9ff',
+  },
+  header: {
+    height: 64,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingHorizontal: 20,
+    backgroundColor: 'rgba(255, 255, 255, 0.4)',
+    borderBottomWidth: 1,
+    borderBottomColor: 'rgba(255, 255, 255, 0.4)',
+    zIndex: 50,
+  },
+  headerTitle: {
+    fontSize: 18,
+    fontWeight: '700',
+    color: '#0b1c30',
+  },
+  scrollContent: {
+    paddingHorizontal: 20,
+    paddingTop: 24,
+    paddingBottom: 150, // Done butonu ve nav bar için
+  },
+  // Hero Section
+  hero: {
+    alignItems: 'center',
+    marginBottom: 32,
+  },
+  avatarWrapper: {
+    position: 'relative',
+    marginBottom: 16,
+  },
+  avatar: {
+    width: 96,
+    height: 96,
+    borderRadius: 48,
+    borderWidth: 4,
+    borderColor: '#fff',
+  },
+  editIconBadge: {
+    position: 'absolute',
+    bottom: 0,
+    right: 0,
+    backgroundColor: '#4648d4',
+    width: 32,
+    height: 32,
+    borderRadius: 16,
+    borderWidth: 4,
+    borderColor: '#f8f9ff',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  // Accordion Cards
+  sectionCard: {
+    backgroundColor: 'rgba(255, 255, 255, 0.7)',
+    borderRadius: 16,
+    padding: 20,
+    marginBottom: 16,
+    borderWidth: 1,
+    borderColor: 'rgba(255, 255, 255, 0.4)',
+    elevation: 0,
+    shadowColor: '#4648d4',
+    shadowOpacity: 0.05,
+    shadowRadius: 10,
+  },
+  cardHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+  },
+  iconBox: {
+    width: 40,
+    height: 40,
+    borderRadius: 12,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: 12,
+  },
+  // Inputs
+  label: {
+    fontSize: 12,
+    fontWeight: '700',
+    color: '#767586',
+    marginBottom: 8,
+    marginTop: 16,
+  },
+  input: {
+    backgroundColor: '#fff',
+    borderWidth: 1,
+    borderColor: '#c7c4d7',
+    borderRadius: 12,
+    paddingHorizontal: 16,
+    height: 48,
+    fontSize: 16,
+    color: '#0b1c30',
+  },
+  saveMiniButton: {
+    backgroundColor: '#4648d4',
+    paddingHorizontal: 20,
+    paddingVertical: 10,
+    borderRadius: 12,
+    alignSelf: 'flex-start',
+    marginTop: 16,
+  },
+  // Footer
+  footerArea: {
+    position: 'absolute',
+    bottom: 80,
+    left: 0,
+    right: 0,
+    paddingHorizontal: 20,
+  },
+  doneButton: {
+    height: 60,
+    borderRadius: 24,
+    backgroundColor: '#4648d4',
+    flexDirection: 'row',
+    justifyContent: 'center',
+    alignItems: 'center',
+    gap: 10,
+    elevation: 10,
+    shadowColor: '#4648d4',
+    shadowOpacity: 0.3,
+    shadowRadius: 15,
+  },
+  // Bottom Nav
+  bottomNav: {
+    position: 'absolute',
+    bottom: 0,
+    width: '100%',
+    flexDirection: 'row',
+    justifyContent: 'space-around',
+    paddingBottom: Platform.OS === 'android' ? 52 : 30, // Android sanal tuşlarını kurtaran pay,
+    paddingTop: 15,
+    backgroundColor: 'rgba(255, 255, 255, 0.8)',
+    borderTopLeftRadius: 24,
+    borderTopRightRadius: 24,
+    borderTopWidth: 1,
+    borderTopColor: 'rgba(255, 255, 255, 0.4)',
+  },
+  navItem: {
+    alignItems: 'center',
+    paddingHorizontal: 12,
+    paddingVertical: 8,
+  },
+  navItemActive: {
+    backgroundColor: '#eef2ff',
+    borderRadius: 16,
+    paddingHorizontal: 16,
+  }
+});
